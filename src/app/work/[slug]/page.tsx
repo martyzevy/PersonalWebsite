@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Reveal } from "@/components/primitives/Reveal";
@@ -79,6 +80,20 @@ export default async function ProjectPage({ params }: PageProps<"/work/[slug]">)
           </h1>
           <p className="text-lead mt-6 max-w-[46ch] text-ink-dim">{project.summary}</p>
 
+          {project.links?.live && (
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <Link
+                href={project.links.live}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2.5 rounded-full bg-ink px-6 py-3 text-sm font-medium text-void transition-opacity hover:opacity-90"
+              >
+                Download on the App Store
+                <span aria-hidden>↗</span>
+              </Link>
+            </div>
+          )}
+
           <dl className="mt-12 grid grid-cols-2 gap-8 border-t border-line pt-8 sm:grid-cols-4">
             <div>
               <dt className="label mb-2">Year</dt>
@@ -118,6 +133,25 @@ export default async function ProjectPage({ params }: PageProps<"/work/[slug]">)
             </div>
           </dl>
         </Reveal>
+
+        {project.screenshots && project.screenshots.length > 0 && (
+          <Reveal className="mt-16">
+            <ul className="-mx-[var(--spacing-gutter)] flex snap-x snap-mandatory gap-4 overflow-x-auto px-[var(--spacing-gutter)] pb-4 sm:gap-6">
+              {project.screenshots.map((src, i) => (
+                <li key={src} className="w-[58vw] max-w-[260px] shrink-0 snap-start">
+                  <Image
+                    src={src}
+                    alt={`${project.title} app screenshot ${i + 1}`}
+                    width={900}
+                    height={1950}
+                    sizes="260px"
+                    className="h-auto w-full rounded-[1.75rem] border border-line"
+                  />
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+        )}
 
         {study ? (
           <div className="mt-24 space-y-24">

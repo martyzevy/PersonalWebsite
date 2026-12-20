@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/primitives/Reveal";
 import { Portrait } from "@/components/primitives/Portrait";
+import { personal } from "@/content/personal";
 import { profile } from "@/content/profile";
 
 export const metadata: Metadata = {
@@ -97,6 +99,40 @@ export default function AboutPage() {
             </Reveal>
           </aside>
         </div>
+
+        <section className="mt-32 pb-8" aria-labelledby="personal-heading">
+          <Reveal>
+            <div className="rule mb-12" />
+            <p className="label mb-4">Personal</p>
+            <h2
+              id="personal-heading"
+              className="max-w-[16ch] text-3xl font-medium tracking-tight text-ink sm:text-5xl"
+            >
+              {personal.heading}
+            </h2>
+            <p className="mt-5 max-w-[52ch] text-[17px] leading-[1.7] text-ink-dim">
+              {personal.blurb}
+            </p>
+          </Reveal>
+
+          <ul className="mt-14 columns-1 gap-6 sm:columns-2 lg:columns-3">
+            {personal.photos.map((photo, i) => (
+              <Reveal as="li" key={photo.src} index={i % 3} className="mb-6 break-inside-avoid">
+                <figure>
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    width={photo.width}
+                    height={photo.height}
+                    sizes="(min-width: 1024px) 380px, (min-width: 640px) 45vw, 100vw"
+                    className="h-auto w-full rounded-xl border border-line"
+                  />
+                  <figcaption className="label mt-3">{photo.caption}</figcaption>
+                </figure>
+              </Reveal>
+            ))}
+          </ul>
+        </section>
       </div>
     </div>
   );

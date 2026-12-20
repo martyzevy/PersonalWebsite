@@ -6,6 +6,8 @@ export type Project = {
   year: string;
   stack: string[];
   links?: { live?: string; github?: string };
+  /** App Store screenshots, served from /public. Portrait phone captures. */
+  screenshots?: string[];
 
   /** Everything below drives the /work/[slug] case study page. */
   study?: {
@@ -35,6 +37,7 @@ export const projects: Project[] = [
     year: "2026",
     stack: ["Django 6", "PostgreSQL", "React Native", "Expo", "Twilio", "Stripe"],
     links: { live: "https://apps.apple.com/us/app/frontline-by-dbc/id6762326948" },
+    screenshots: ["/projects/frontline/1.jpg", "/projects/frontline/2.jpg", "/projects/frontline/3.jpg", "/projects/frontline/4.jpg"],
     study: {
       problem: [
         "Small contractors lose money in a very specific place: the call they can't answer because they're on a roof. The lead calls the next name on the list, and nobody ever knows it happened.",
@@ -81,6 +84,8 @@ export const projects: Project[] = [
       "Describe a trade, price alert, or recurring rule in plain English; an LLM pipeline turns it into a structured order executed against a live brokerage.",
     year: "2026",
     stack: ["Django REST", "PostgreSQL", "Redis", "Celery", "React Native", "Expo"],
+    links: { live: "https://apps.apple.com/us/app/nava-natural-language-trading/id6800348586" },
+    screenshots: ["/projects/nava/1.jpg", "/projects/nava/2.jpg", "/projects/nava/3.jpg", "/projects/nava/4.jpg"],
     study: {
       problem: [
         "Trading interfaces demand structured input — ticker, side, quantity, order type — while people think in sentences. The translation layer is genuinely useful, and it is also the most dangerous thing you can build, because the output spends real money.",
@@ -116,7 +121,7 @@ export const projects: Project[] = [
         },
       ],
       results: [
-        { value: "~440", label: "Automated tests" },
+        { value: "Real-time", label: "Persistent WebSocket price alerts" },
         { value: "9", label: "External integrations" },
       ],
     },

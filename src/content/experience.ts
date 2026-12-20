@@ -19,16 +19,16 @@ export type Role = {
 export const experience: Role[] = [
   {
     company: "CodeHS",
-    title: "Software Engineer",
-    period: "June 2024 — Present",
-    start: "2024-06",
+    title: "Software Engineer II",
+    period: "August 2025 — Present",
+    start: "2025-08",
     end: null,
     location: "Chicago, IL",
     current: true,
     points: [
-      "Shipped AI-assisted code generation in the CodeHS editor, letting students build HTML pages with teacher visibility and moderation controls — in use across thousands of school districts nationwide.",
+      "Shipped AI-assisted code generation in the CodeHS editor, letting students build HTML pages with teacher visibility and moderation controls — in use across hundreds of school districts nationwide.",
       "Designed and shipped student group and section pod features, so districts on automated rostering can split oversized or fragmented class rosters into workable teaching units.",
-      "Migrated SQL programs from the legacy editor onto the current IDE, extending code replay and keystroke-level activity capture to SQL for the first time.",
+      "Migrated SQL programs from the legacy editor onto the modern IDE, extending code replay and keystroke-level activity capture to SQL for the first time.",
       "Built an internal Slack tool that detects posted Loom links, pulls transcripts via BeautifulSoup, and returns AI summaries enriched with channel context — removing the need to watch full recordings.",
     ],
     stack: ["Python", "JavaScript", "SQL"],

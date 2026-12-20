@@ -9,7 +9,7 @@
 
 export const profile = {
   name: "Martin Estrin",
-  role: "Software Engineer",
+  role: "Software Engineer II",
 
   company: {
     name: "CodeHS",
@@ -33,7 +33,7 @@ export const profile = {
      * aligned regardless of how wide each emoji renders.
      */
     lines: [
-      { icon: "💻", text: "swe @ codehs" },
+      { icon: "💻", text: "swe 2 @ codehs" },
       { icon: "🎓", text: "prev cs + business @ usc" },
       { icon: "🛠️", text: "building frontline + nava" },
       { icon: "📍", text: "chicago" },
@@ -54,12 +54,12 @@ export const profile = {
 
   /** Homepage, section 01. */
   intro:
-    "I'm a software engineer at CodeHS, where I use AI tools to build software for thousands of school districts nationwide. Outside of work I build and ship complete products on my own.",
+    "I'm a software engineer (SWE II) at CodeHS, where I use AI tools to build scalable software for hundreds of school districts nationwide. Outside of work I build and ship complete products on my own.",
 
   /** Longer bio for /about. Each string is its own paragraph. */
   bio: [
-    "I'm a software engineer at CodeHS in Chicago, working on the editor and the infrastructure around it. I shipped AI-assisted code generation that lets students build web pages with teacher visibility and moderation controls, now in use across thousands of school districts nationwide, and built the group and section features that let districts split oversized rosters into something teachable.",
-    "I studied Computer Science and Business Administration at USC, graduating in 2025. I joined CodeHS as an intern in 2024 and moved into the full-time engineering team in 2025. I've also been writing and running coursework for USC's introductory algorithms class since my sophomore year — ten homework assignments, fifteen sets of lecture notes, and a lot of office hours on NP-completeness.",
+    "I'm a Software Engineer II at CodeHS in Chicago, working on the web-based IDE and infrastructure around it. I shipped AI-assisted code generation that lets students build web pages with teacher visibility and moderation controls, now in use across hundreds of school districts nationwide.",
+    "I studied Computer Science and Business Administration at USC, graduating in 2025. I joined CodeHS as an intern in 2024 and moved into the full-time engineering team in 2025.",
     "What I like most isn't any one part of the stack — it's the process of building something end to end: figuring out the actual shape of the problem, building a first version, breaking it, and fixing it until it's boring in the right way.",
   ],
 
