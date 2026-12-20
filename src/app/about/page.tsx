@@ -100,7 +100,7 @@ export default function AboutPage() {
           </aside>
         </div>
 
-        <section className="mt-32 pb-8" aria-labelledby="personal-heading">
+        <section id="off-the-clock" className="mt-32 scroll-mt-24 pb-8" aria-labelledby="personal-heading">
           <Reveal>
             <div className="rule mb-12" />
             <p className="label mb-4">Personal</p>

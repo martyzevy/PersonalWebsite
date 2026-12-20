@@ -104,6 +104,7 @@ export function CommandPalette() {
       { id: "home", label: "Home", group: "Navigate", run: go("/") },
       { id: "work", label: "All work", group: "Navigate", keywords: "projects index", run: go("/work") },
       { id: "about", label: "About", group: "Navigate", keywords: "bio background", run: go("/about") },
+      { id: "personal", label: "Off the clock", group: "Navigate", keywords: "personal photos fun hobbies ski travel dog afk", run: go("/about#off-the-clock") },
 
       ...projects.map<Command>((p) => ({
         id: `p-${p.slug}`,

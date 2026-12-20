@@ -10,6 +10,7 @@ import { Magnetic } from "@/components/primitives/Magnetic";
 const NAV = [
   { href: "/work", label: "Work" },
   { href: "/about", label: "About" },
+  { href: "/about#off-the-clock", label: "Off the clock" },
 ];
 
 export function Nav() {
